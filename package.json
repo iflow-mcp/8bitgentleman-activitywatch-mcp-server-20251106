@@ -1,5 +1,5 @@
 {
-  "name": "activitywatch-mcp-server",
+  "name": "@iflow-mcp/8bitgentleman-activitywatch-mcp-server-20251106",
   "version": "1.1.0",
   "description": "Model Context Protocol server for ActivityWatch time tracking data",
   "type": "module",
